@@ -1,5 +1,5 @@
 ## Welcome to the SLIM wiki
 
 
-## Post-clustering
+# Post-clustering
 * [LULU post clustering](https://github.com/tobiasgf/lulu)
