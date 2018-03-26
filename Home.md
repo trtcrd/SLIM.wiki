@@ -2,4 +2,4 @@
 
 
 # Post-clustering
-* [LULU post clustering](https://github.com/tobiasgf/lulu)
+* [LULU post clustering](https://github.com/trtcrd/SLIM/wiki/LULU-post-clustering-module)
