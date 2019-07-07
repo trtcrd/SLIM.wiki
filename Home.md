@@ -1,7 +1,7 @@
 ## Welcome to the SLIM wiki
 
 # ASVs inference / OTUs clustering
-* [DADA2](https://github.com/trtcrd/SLIM/wiki/OTU---IDTAXA-classifier)
+* [DADA2](https://github.com/trtcrd/SLIM/wiki/DADA2)
 
 # Taxonomic assignment
 * [OTU/ASV table - IDTAXA](https://github.com/trtcrd/SLIM/wiki/OTU---IDTAXA-classifier)
