@@ -27,3 +27,20 @@ This module integrate the DADA2 workflow.
 
 * DADA2 webpage: https://benjjneb.github.io/dada2/index.html
 * DADA2 publication: https://www.nature.com/articles/nmeth.3869
+
+## Known issue
+
+On macOS, the DADA2 module returns: 
+```Error in names(answer) <- names1 : 
+  'names' attribute [30] must be the same length as the vector [10]
+Calls: filterAndTrim -> mcmapply
+In addition: Warning message:
+In mclapply(seq_len(n), do_one, mc.preschedule = mc.preschedule,  :
+  scheduled cores 2, 3, 4, 5, 6 did not deliver results, all values of the jobs will be affected
+```
+Docker v2.0.0.3
+R version 3.6.0
+dada2_1.12.1 
+
+Seems to be a docker issue, as the script on macOS version of R runs it fine. 
+
